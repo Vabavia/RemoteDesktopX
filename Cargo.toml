@@ -1,0 +1,9 @@
+[workspace]
+members = ["crates/client-core", "crates/client-ui"]
+resolver = "2"
+
+[workspace.package]
+license = "0BSD"
+edition = "2021"
+version = "0.1.0"
+rust-version = "1.85"

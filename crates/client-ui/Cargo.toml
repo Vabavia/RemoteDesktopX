@@ -1,0 +1,19 @@
+[package]
+name = "remotedesktopx"
+license.workspace = true
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "RemoteDesktopX"
+path = "src/main.rs"
+
+[features]
+default = ["desktop"]
+desktop = ["dioxus/desktop"]
+mobile = ["dioxus/mobile"]
+
+[dependencies]
+dioxus = "0.7"
+remotedesktopx-core = { path = "../client-core" }
